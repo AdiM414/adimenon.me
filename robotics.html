@@ -9,12 +9,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  .page-shell.results-side { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 2rem; align-items: start; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-  .results-side #competition-results { padding: 1.5rem; }
-  .rov-figure { margin: 0 0 1.5rem; }
-  .rov-figure img { display: block; width: 100%; height: auto; }
+  .page-header { padding-bottom: 1rem; }
+  .page-shell.robotics-shell { display: block; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+  .robotics-shell #role-progression { padding-top: 1rem; }
+  .photo-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; }
+  .rov-figure { flex: 1 1 280px; margin: 0; }
+  .rov-figure img { display: block; width: 100%; height: 320px; object-fit: cover; }
   .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; opacity: .7; }
-  @media (max-width: 900px) { .page-shell.results-side { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -223,37 +224,35 @@
     <p>In my freshman year, I visited a newly founded local robotics club, and the second I stepped into the workspace I couldn't contain my excitement at the chance to use genuinely advanced, expensive tools to build the most capable robot I could imagine doing incredible things underwater - I signed up immediately. Since then I've learned circuitry, CAD, soldering, and software from three experienced adult mentors and a team of five to fifteen like-minded high schoolers, competed from regional to international levels, and run community outreach like build-your-own-robot stations at county science fairs. The late nights finishing a robot before deadline built real friendships I'm deeply grateful for, but the work hasn't always been evenly shared - inconsistent commitment from some teammates became our biggest setback, and it taught me that a team's success often comes down to whoever is willing to pick up the slack. That's the reliable, resilient link I try to be, wherever I go.</p>
   </section>
 
-<div class="page-shell results-side">
+<div class="page-shell robotics-shell">
   <div class="page-main">
 
   <section class="block" id="role-progression">
     <div class="block-head">
-      <h2>Role progression</h2>
+      <h2>Roles</h2>
     </div>
     <div class="timeline-h">
-      <div class="timeline-h-entry">
-        <span class="timeline-h-year">Since 2025</span>
-        <h3>VP of Engineering</h3>
-        <p>Ranger category. Lead a group of 3 coders who built an AI-based image detection system, and lead the ROV hardware integration team of 4 while supporting the CTO in making the ROV. Build and test, write technical reports, and develop software with team members.</p>
-      </div>
-      
-      <div class="timeline-h-entry">
-        <span class="timeline-h-year">2024-2025</span>
-        <h3>Electrical Engineer / Circuit Designer</h3>
-        <p>Ranger category. Custom-designed the PCBs for the ROVs' internal electronics and collaborated on technical report writing and circuit design. Developed an AI recognition software that identifies invasive European green crabs in real time.</p>
-      </div>
-      
       <div class="timeline-h-entry">
         <span class="timeline-h-year">2023-2024</span>
         <h3>Circuit Designer</h3>
         <p>Navigator category, Angry Otters team. Constructed the inner electronics of the ROV and developed custom PCB boards to maximize ROV productivity.</p>
       </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2024-2025</span>
+        <h3>Electrical Engineer / Circuit Designer</h3>
+        <p>Ranger category. Custom-designed the PCBs for the ROVs' internal electronics and collaborated on technical report writing and circuit design. Developed an AI recognition software that identifies invasive European green crabs in real time.</p>
+      </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">Since 2025</span>
+        <h3>VP of Engineering</h3>
+        <p>Ranger category. Lead a group of 3 coders who built an AI-based image detection system, and lead the ROV hardware integration team of 4 while supporting the CTO in making the ROV. Build and test, write technical reports, and develop software with team members.</p>
+      </div>
     </div>
   </section>
 
-  </div>
 
-  <section class="block block-panel" id="competition-results">
+  <section class="block" id="competition-results">
+    <div class="photo-row">
     <figure class="rov-figure">
       <img src="assets/competition_dub.webp" alt="Our team in red coveralls with the trophy at the 2026 MATE ROV World Championship">
       <figcaption>Our team with the trophy at the 2026 World Championship</figcaption>
@@ -262,32 +261,34 @@
       <img src="assets/rov_img.webp" alt="Our underwater ROV in the competition pool">
       <figcaption>Our ROV in the pool</figcaption>
     </figure>
+    </div>
     <div class="block-head">
       <h2>MATE ROV Competition</h2>
     </div>
-    <div class="entry-list">
-      <div class="entry">
-        <h3>2026 MATE ROV World Championship - 1st Place</h3>
-        <p>Ranger category, St. John's, Newfoundland &amp; Labrador, Canada. Won among 47 teams from 15 countries.</p>
-      </div>
-      <div class="entry">
-        <h3>2026 MATE Northern California Regional - 1st Place</h3>
-        <p>Ranger category, Watsonville, CA.</p>
-      </div>
-      <div class="entry">
-        <h3>2025 MATE ROV World Championship - 3rd Place</h3>
-        <p>Ranger category, Alpena, Michigan, USA.</p>
-      </div>
-      <div class="entry">
-        <h3>2025 MATE Northern California Regional - 1st Place</h3>
-        <p>Ranger category, Watsonville, CA.</p>
-      </div>
-      <div class="entry">
-        <h3>2024 MATE Northern California Regional - 2nd Place</h3>
+    <div class="timeline-h">
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2024</span>
+        <h3>NorCal Regional - 2nd Place</h3>
         <p>Navigator category, Angry Otters team, Watsonville, CA.</p>
+      </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2025</span>
+        <h3>World Championship - 3rd Place</h3>
+        <p>Ranger category, Alpena, Michigan, USA.</p>
+        <h3>NorCal Regional - 1st Place</h3>
+        <p>Ranger category, Watsonville, CA.</p>
+      </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2026</span>
+        <h3>World Championship - 1st Place</h3>
+        <p>Ranger category, St. John's, Newfoundland &amp; Labrador, Canada. Won among 47 teams from 15 countries.</p>
+        <h3>NorCal Regional - 1st Place</h3>
+        <p>Ranger category, Watsonville, CA.</p>
       </div>
     </div>
   </section>
+
+  </div>
 
 </div>
 
