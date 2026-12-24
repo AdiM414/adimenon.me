@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design and Development of an Autonomous Wildfire Suppression Firefighting Robot | Adi Menon</title>
+<meta name="description" content="Design and Development of an Autonomous Wildfire Suppression Firefighting Robot - ISEF 2026 poster by Adi Menon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .poster-page { max-width: 900px; margin: 0 auto; padding: 96px 24px; }
+  .poster-page h1 { font-size: clamp(1.8rem, 4.5vw, 3rem); line-height: 1.15; }
+  .poster-page p { margin: 16px 0 32px; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">ADI MENON</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="topnav" id="topnav">
+    <div class="nav-item">
+      <a href="index.html">Home <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="index.html#breakthrough">
+            <span class="dropdown-card-title">The Breakthrough</span>
+            <span class="dropdown-card-sub">2026 - ROV Worlds win, ISEF, Conrad</span>
+          </a>
+          <a class="dropdown-card" href="index.html#spark">
+            <span class="dropdown-card-title">The Spark</span>
+            <span class="dropdown-card-sub">2020-2023 - CZU fire to first robots</span>
+          </a>
+          <a class="dropdown-card" href="index.html#building">
+            <span class="dropdown-card-title">Building &amp; Learning</span>
+            <span class="dropdown-card-sub">2023-2025 - ROV team, AI research</span>
+          </a>
+          <a class="dropdown-card" href="index.html#next">
+            <span class="dropdown-card-title">What's Next</span>
+            <span class="dropdown-card-sub">Wildfire robot, senior year</span>
+          </a>
+          <a class="dropdown-card" href="index.html#curiosity-in-machines">
+            <span class="dropdown-card-title">Curiosity in Machines</span>
+            <span class="dropdown-card-sub">Cars, drones, Maker Faire</span>
+          </a>
+          <a class="dropdown-card" href="index.html#tenacious-learning">
+            <span class="dropdown-card-title">Tenacious Learning</span>
+            <span class="dropdown-card-sub">Teaching myself computer vision</span>
+          </a>
+          <a class="dropdown-card" href="index.html#passion-for-robotics">
+            <span class="dropdown-card-title">Passion for Robotics</span>
+            <span class="dropdown-card-sub">Firefighting robot build</span>
+          </a>
+          <a class="dropdown-card" href="index.html#hands-on-experimentation">
+            <span class="dropdown-card-title">Hands-On Experimentation</span>
+            <span class="dropdown-card-sub">4+ years perfecting avocado toast</span>
+          </a>
+          <a class="dropdown-card" href="index.html#achievements">
+            <span class="dropdown-card-title">Achievements</span>
+            <span class="dropdown-card-sub">Year-by-year highlights, 2022-2026</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="academics.html">Academics <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="academics.html#coursework">
+            <span class="dropdown-card-title">Coursework</span>
+            <span class="dropdown-card-sub">9th–12th grade · GPA 4.34</span>
+          </a>
+          <a class="dropdown-card" href="academics.html#college-courses">
+            <span class="dropdown-card-title">College Coursework</span>
+            <span class="dropdown-card-sub">Stanford, UND, UC Scout</span>
+          </a>
+          <a class="dropdown-card" href="academics.html#skills">
+            <span class="dropdown-card-title">Skills</span>
+            <span class="dropdown-card-sub">Coding, electronics, robotics</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="projects.html">STEM Projects <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="projects.html#project-2026">
+            <span class="dropdown-card-title">2026 - Wildfire Robot</span>
+            <span class="dropdown-card-sub">YOLOv8 + sensor fusion, photos &amp; video</span>
+          </a>
+          <a class="dropdown-card" href="projects.html#project-2025">
+            <span class="dropdown-card-title">2025 - Self-Driving Car AI</span>
+            <span class="dropdown-card-sub">ResNet-50 vs. VGG-16</span>
+          </a>
+          <a class="dropdown-card" href="projects.html#project-2024">
+            <span class="dropdown-card-title">2024 - Sensor Fusion</span>
+            <span class="dropdown-card-sub">LiDAR + Ultrasonic + IR</span>
+          </a>
+          <a class="dropdown-card" href="projects.html#project-2023">
+            <span class="dropdown-card-title">2023 - Ultrasonic Eyes</span>
+            <span class="dropdown-card-sub">HC-SR04 accuracy testing</span>
+          </a>
+          <a class="dropdown-card" href="projects.html#project-2022">
+            <span class="dropdown-card-title">2022 - Flying Drones</span>
+            <span class="dropdown-card-sub">First engineering project</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="robotics.html">Robotics <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="robotics.html#role-progression">
+            <span class="dropdown-card-title">Role Progression</span>
+            <span class="dropdown-card-sub">Navigator → Circuit Designer → VP Engineering</span>
+          </a>
+          <a class="dropdown-card" href="robotics.html#competition-results">
+            <span class="dropdown-card-title">Competition Results</span>
+            <span class="dropdown-card-sub">1st Worlds 2026, 3rd Worlds 2025</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="awards.html">Awards <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="awards.html#awards-2026">
+            <span class="dropdown-card-title">2026</span>
+            <span class="dropdown-card-sub">ISEF Award, Best in Show, Conrad Innovator</span>
+          </a>
+          <a class="dropdown-card" href="awards.html#awards-2025">
+            <span class="dropdown-card-title">2025</span>
+            <span class="dropdown-card-sub">1st Computer Science, Genius Olympiad</span>
+          </a>
+          <a class="dropdown-card" href="awards.html#awards-2024">
+            <span class="dropdown-card-title">2024</span>
+            <span class="dropdown-card-sub">1st Physics, Yale STEM award</span>
+          </a>
+          <a class="dropdown-card" href="awards.html#awards-2023">
+            <span class="dropdown-card-title">2023</span>
+            <span class="dropdown-card-sub">1st Physics, CSEF 3rd place</span>
+          </a>
+          <a class="dropdown-card" href="awards.html#awards-2022">
+            <span class="dropdown-card-title">2022</span>
+            <span class="dropdown-card-sub">1st Physics, US Metric award</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <a href="press.html">Press</a>
+    <div class="nav-item">
+      <a href="community.html">Community <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="community.html#volunteering">
+            <span class="dropdown-card-title">Volunteering</span>
+            <span class="dropdown-card-sub">Aegis Living, PCS, YouthServe, Teen Kitchen</span>
+          </a>
+          <a class="dropdown-card" href="community.html#hobbies">
+            <span class="dropdown-card-title">Hobbies</span>
+            <span class="dropdown-card-sub">Guitar, woodworking, tennis, cooking</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a href="story.html">My Story <span class="caret">&#9662;</span></a>
+      <div class="dropdown-panel">
+        <div class="dropdown-panel-inner">
+          <a class="dropdown-card" href="story.html#breakthrough">
+            <span class="dropdown-card-title">The Breakthrough</span>
+            <span class="dropdown-card-sub">2026 - ROV Worlds win, ISEF, Conrad</span>
+          </a>
+          <a class="dropdown-card" href="story.html#spark">
+            <span class="dropdown-card-title">The Spark</span>
+            <span class="dropdown-card-sub">2020-2023 - CZU fire to first robots</span>
+          </a>
+          <a class="dropdown-card" href="story.html#building">
+            <span class="dropdown-card-title">Building &amp; Learning</span>
+            <span class="dropdown-card-sub">2023-2025 - ROV team, AI research</span>
+          </a>
+          <a class="dropdown-card" href="story.html#next">
+            <span class="dropdown-card-title">What's Next</span>
+            <span class="dropdown-card-sub">Wildfire robot, senior year</span>
+          </a>
+          <a class="dropdown-card" href="story.html#curiosity-in-machines">
+            <span class="dropdown-card-title">Curiosity in Machines</span>
+            <span class="dropdown-card-sub">Cars, drones, Maker Faire</span>
+          </a>
+          <a class="dropdown-card" href="story.html#tenacious-learning">
+            <span class="dropdown-card-title">Tenacious Learning</span>
+            <span class="dropdown-card-sub">Teaching myself computer vision</span>
+          </a>
+          <a class="dropdown-card" href="story.html#passion-for-robotics">
+            <span class="dropdown-card-title">Passion for Robotics</span>
+            <span class="dropdown-card-sub">Firefighting robot build</span>
+          </a>
+          <a class="dropdown-card" href="story.html#hands-on-experimentation">
+            <span class="dropdown-card-title">Hands-On Experimentation</span>
+            <span class="dropdown-card-sub">4+ years perfecting avocado toast</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <a class="nav-contact" href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="poster-page">
+  <h1>Design and Development of an Autonomous Wildfire Suppression Firefighting Robot</h1>
+  <p>ISEF 2026 project poster</p>
+  <a class="btn" href="assets/ISEF_2026_Adi_Poster.pdf" target="_blank" rel="noopener">View poster (PDF)</a>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
