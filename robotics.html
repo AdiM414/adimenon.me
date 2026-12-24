@@ -9,10 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  .rov-photo { display: block; width: 100%; max-width: 760px; height: auto; margin: 2rem auto 0; }
   .page-shell.results-side { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 2rem; align-items: start; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
   .results-side #competition-results { padding: 1.5rem; }
-  .results-side #competition-results img { display: block; width: 100%; height: auto; margin-top: 1rem; }
+  .rov-figure { margin: 0 0 1.5rem; }
+  .rov-figure img { display: block; width: 100%; height: auto; }
+  .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; opacity: .7; }
   @media (max-width: 900px) { .page-shell.results-side { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
@@ -220,28 +221,12 @@
     <span class="eyebrow-mono">// x academy hephaestus robotics</span>
     <h1>Robotics</h1>
     <p>In my freshman year, I visited a newly founded local robotics club, and the second I stepped into the workspace I couldn't contain my excitement at the chance to use genuinely advanced, expensive tools to build the most capable robot I could imagine doing incredible things underwater - I signed up immediately. Since then I've learned circuitry, CAD, soldering, and software from three experienced adult mentors and a team of five to fifteen like-minded high schoolers, competed from regional to international levels, and run community outreach like build-your-own-robot stations at county science fairs. The late nights finishing a robot before deadline built real friendships I'm deeply grateful for, but the work hasn't always been evenly shared - inconsistent commitment from some teammates became our biggest setback, and it taught me that a team's success often comes down to whoever is willing to pick up the slack. That's the reliable, resilient link I try to be, wherever I go.</p>
-    <img class="rov-photo" src="assets/rov_img.webp" alt="Our team's underwater ROV in the competition pool">
   </section>
 
 <div class="page-shell results-side">
   <div class="page-main">
 
   <section class="block" id="role-progression">
-    <div class="stat-strip" style="border: none; padding: 0 0 3rem;">
-      <div class="stat" style="border-left: none;">
-        <span class="stat-num">1st</span>
-        <span class="stat-label">MATE ROV World<br>Championship, 2026</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">1st</span>
-        <span class="stat-label">MATE NorCal<br>Regional, 2026</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">3rd</span>
-        <span class="stat-label">MATE ROV World<br>Championship, 2025</span>
-      </div>
-    </div>
-
     <div class="block-head">
       <h2>Role progression</h2>
     </div>
@@ -267,15 +252,21 @@
   </div>
 
   <section class="block block-panel" id="competition-results">
+    <figure class="rov-figure">
+      <img src="assets/competition_dub.webp" alt="Our team in red coveralls with the trophy at the 2026 MATE ROV World Championship">
+      <figcaption>Our team with the trophy at the 2026 World Championship</figcaption>
+    </figure>
+    <figure class="rov-figure">
+      <img src="assets/rov_img.webp" alt="Our underwater ROV in the competition pool">
+      <figcaption>Our ROV in the pool</figcaption>
+    </figure>
     <div class="block-head">
-      <span class="eyebrow-mono">competition results</span>
       <h2>MATE ROV Competition</h2>
     </div>
     <div class="entry-list">
       <div class="entry">
         <h3>2026 MATE ROV World Championship - 1st Place</h3>
         <p>Ranger category, St. John's, Newfoundland &amp; Labrador, Canada. Won among 47 teams from 15 countries.</p>
-        <img src="assets/competition_dub.webp" alt="Our team in red coveralls with the trophy at the 2026 MATE ROV World Championship">
       </div>
       <div class="entry">
         <h3>2026 MATE Northern California Regional - 1st Place</h3>
