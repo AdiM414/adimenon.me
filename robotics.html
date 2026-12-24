@@ -10,12 +10,19 @@
 <link rel="stylesheet" href="styles.css">
 <style>
   .page-header { padding-bottom: 1rem; }
-  .page-shell.robotics-shell { display: block; max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+  .page-shell.robotics-shell { display: block; max-width: 1600px; margin: 0 auto; padding: 0 1.5rem; }
   .robotics-shell #role-progression { padding-top: 1rem; }
   .photo-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; }
   .rov-figure { flex: 1 1 280px; margin: 0; }
   .rov-figure img { display: block; width: 100%; height: 320px; object-fit: cover; }
   .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; opacity: .7; }
+  .six { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
+  .six .timeline-h { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .six h2 { font-size: 1.6rem; }
+  .six h3 { font-size: 1rem; }
+  .six p { font-size: .85rem; }
+  @media (max-width: 1100px) { .six { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .six .timeline-h { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -219,7 +226,7 @@
 <main>
 
   <section class="page-header">
-    <span class="eyebrow-mono">X academy Hephaestus Robotics</span>
+    <span class="eyebrow-mono">// x academy hephaestus robotics</span>
     <h1>Robotics</h1>
     <p>In my freshman year, I visited a newly founded local robotics club, and the second I stepped into the workspace I couldn't contain my excitement at the chance to use genuinely advanced, expensive tools to build the most capable robot I could imagine doing incredible things underwater - I signed up immediately. Since then I've learned circuitry, CAD, soldering, and software from three experienced adult mentors and a team of five to fifteen like-minded high schoolers, competed from regional to international levels, and run community outreach like build-your-own-robot stations at county science fairs. The late nights finishing a robot before deadline built real friendships I'm deeply grateful for, but the work hasn't always been evenly shared - inconsistent commitment from some teammates became our biggest setback, and it taught me that a team's success often comes down to whoever is willing to pick up the slack. That's the reliable, resilient link I try to be, wherever I go.</p>
   </section>
@@ -238,34 +245,50 @@
       <figcaption>Our ROV in the pool</figcaption>
     </figure>
     </div>
-    <div class="block-head" id="competition-results">
-      <h2>Roles &amp; competition results</h2>
-    </div>
-    <div class="timeline-h">
+    <div class="six">
+      <div id="roles">
+        <div class="block-head"><h2>Roles</h2></div>
+        <div class="timeline-h">
       <div class="timeline-h-entry">
         <span class="timeline-h-year">2023-2024</span>
         <h3>Circuit Designer</h3>
         <p>Navigator category, Angry Otters team. Constructed the inner electronics of the ROV and developed custom PCB boards to maximize ROV productivity.</p>
-        <h3>NorCal Regional - 2nd Place</h3>
-        <p>Navigator category, Angry Otters team, Watsonville, CA.</p>
       </div>
       <div class="timeline-h-entry">
         <span class="timeline-h-year">2024-2025</span>
         <h3>Electrical Engineer / Circuit Designer</h3>
         <p>Ranger category. Custom-designed the PCBs for the ROVs' internal electronics and collaborated on technical report writing and circuit design. Developed an AI recognition software that identifies invasive European green crabs in real time.</p>
+      </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">Since 2025</span>
+        <h3>VP of Engineering</h3>
+        <p>Ranger category. Lead a group of 3 coders who built an AI-based image detection system, and lead the ROV hardware integration team of 4 while supporting the CTO in making the ROV. Build and test, write technical reports, and develop software with team members.</p>
+      </div>
+        </div>
+      </div>
+      <div id="competition-results">
+        <div class="block-head"><h2>Competition results</h2></div>
+        <div class="timeline-h">
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2024</span>
+        <h3>NorCal Regional - 2nd Place</h3>
+        <p>Navigator category, Angry Otters team, Watsonville, CA.</p>
+      </div>
+      <div class="timeline-h-entry">
+        <span class="timeline-h-year">2025</span>
         <h3>World Championship - 3rd Place</h3>
         <p>Ranger category, Alpena, Michigan, USA.</p>
         <h3>NorCal Regional - 1st Place</h3>
         <p>Ranger category, Watsonville, CA.</p>
       </div>
       <div class="timeline-h-entry">
-        <span class="timeline-h-year">Since 2025</span>
-        <h3>VP of Engineering</h3>
-        <p>Ranger category. Lead a group of 3 coders who built an AI-based image detection system, and lead the ROV hardware integration team of 4 while supporting the CTO in making the ROV. Build and test, write technical reports, and develop software with team members.</p>
+        <span class="timeline-h-year">2026</span>
         <h3>World Championship - 1st Place</h3>
         <p>Ranger category, St. John's, Newfoundland &amp; Labrador, Canada. Won among 47 teams from 15 countries.</p>
         <h3>NorCal Regional - 1st Place</h3>
         <p>Ranger category, Watsonville, CA.</p>
+      </div>
+        </div>
       </div>
     </div>
   </section>
