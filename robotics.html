@@ -12,10 +12,6 @@
   .page-header { padding-bottom: 1rem; }
   .page-shell.robotics-shell { display: block; max-width: 1600px; margin: 0 auto; padding: 0 1.5rem; }
   .robotics-shell #role-progression { padding-top: 1rem; }
-  .photo-row { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem; }
-  .rov-figure { flex: 1 1 280px; margin: 0; }
-  .rov-figure img { display: block; width: 100%; height: 320px; object-fit: cover; }
-  .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; opacity: .7; }
   .six { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; align-items: start; }
   .six .timeline-h { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   .six h2 { font-size: 1.6rem; }
@@ -23,6 +19,12 @@
   .six p { font-size: .85rem; }
   @media (max-width: 1100px) { .six { grid-template-columns: 1fr; } }
   @media (max-width: 700px) { .six .timeline-h { grid-template-columns: 1fr; } }
+  .page-header { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; align-items: center; max-width: 1600px; margin: 0 auto; }
+  .intro-text > * { margin-left: 0; max-width: none; }
+  .rov-figure { margin: 0 0 1.5rem; }
+  .rov-figure img { display: block; width: 100%; height: auto; }
+  .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; color: #ec7449; }
+  @media (max-width: 900px) { .page-header { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -226,15 +228,11 @@
 <main>
 
   <section class="page-header">
-    <span class="eyebrow-mono">Hesphaestus Robotics, X-Academy, Santa Cruz CA</span>
+    <div class="intro-text">
+    <span class="eyebrow-mono">Hephaestus Robotics, X-Academy, Santa Cruz CA</span>
     <h1>Robotics</h1>
     <p>In my freshman year, I visited a newly founded local robotics club, and the second I stepped into the workspace I couldn't contain my excitement at the chance to use genuinely advanced, expensive tools to build the most capable robot I could imagine doing incredible things underwater - I signed up immediately. Since then I've learned circuitry, CAD, soldering, and software from three experienced adult mentors and a team of five to fifteen like-minded high schoolers, competed from regional to international levels, and run community outreach like build-your-own-robot stations at county science fairs. The late nights finishing a robot before deadline built real friendships I'm deeply grateful for, but the work hasn't always been evenly shared - inconsistent commitment from some teammates became our biggest setback, and it taught me that a team's success often comes down to whoever is willing to pick up the slack. That's the reliable, resilient link I try to be, wherever I go.</p>
-  </section>
-
-<div class="page-shell robotics-shell">
-  <div class="page-main">
-
-  <section class="block" id="role-progression">
+    </div>
     <div class="photo-row">
     <figure class="rov-figure">
       <img src="assets/competition_dub.webp" alt="Our team in red coveralls with the trophy at the 2026 MATE ROV World Championship">
@@ -245,6 +243,12 @@
       <figcaption>Our ROV in the pool</figcaption>
     </figure>
     </div>
+  </section>
+
+<div class="page-shell robotics-shell">
+  <div class="page-main">
+
+  <section class="block" id="role-progression">
     <div class="six">
       <div id="roles">
         <div class="block-head"><h2>Roles</h2></div>
