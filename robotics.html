@@ -25,6 +25,10 @@
   .rov-figure img { display: block; width: 100%; height: auto; }
   .rov-figure figcaption { margin-top: .5rem; font-size: .8rem; color: #ec7449; }
   @media (max-width: 900px) { .page-header { grid-template-columns: 1fr; } }
+  .photo-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+  .photo-row .rov-figure { max-width: none; margin: 0; }
+  .photo-row img { aspect-ratio: 3 / 2; object-fit: cover; }
+  @media (max-width: 600px) { .photo-row { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -240,7 +244,7 @@
     </figure>
     <figure class="rov-figure">
       <img src="assets/ROV_world_championships_25.jpg" alt="Our team at the 2025 MATE ROV World Championship in Alpena, Michigan">
-      <figcaption>3rd place at the 2025 MATE ROV World Championship, Alpena, Michigan</figcaption>
+      <figcaption>Our team with 3rd place (out of 38 teams) at the 2025 MATE ROV World Championships, Alpena, MI, USA</figcaption>
     </figure>
     </div>
   </section>
@@ -283,7 +287,7 @@
       <div class="timeline-h-entry">
         <span class="timeline-h-year">2025</span>
         <h3>World Championship - 3rd Place</h3>
-        <p>Ranger category, Alpena, Michigan, USA.</p>
+        <p>Ranger category, Alpena, Michigan, USA. Placed 3rd out of 38 teams.</p>
         <h3>NorCal Regional - 1st Place</h3>
         <p>Ranger category, Watsonville, CA.</p>
       </div>
